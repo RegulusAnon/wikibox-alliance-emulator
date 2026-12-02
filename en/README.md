@@ -26,9 +26,13 @@ It runs **entirely on GitHub**. It is a static site published with GitHub Pages:
 | 📱 **Responsive** | Works on phones, switching between editor and preview. |
 
 ### Included templates
-European Union · NATO · Mercosur · BRICS · ASEAN · *Pantheon Pact* (fictional example) · Blank
+European Union · NATO · Mercosur · BRICS · ASEAN · Arab League · Visegrád Group · Eurasian Economic Union
 
-Open a template straight from the URL with `?preset=eu`, `?preset=nato`, `?preset=mercosul`, `?preset=brics`, `?preset=asean`, `?preset=pantheon` or `?preset=blank`.
+From the *The Fire Rises* mod: Pacific Defense Treaty Organization · Axis of Resistance
+
+Other: *Pantheon Pact* (fictional example) · Blank
+
+Open a template straight from the URL with `?preset=eu`, `?preset=nato`, `?preset=mercosul`, `?preset=brics`, `?preset=asean`, `?preset=arab`, `?preset=v4`, `?preset=eaeu`, `?preset=pdto`, `?preset=axis`, `?preset=pantheon` or `?preset=blank`.
 
 > Template data is illustrative and may become outdated. Check the facts before publishing.
 
@@ -106,6 +110,7 @@ This is an independent project that **emulates the layout** of MediaWiki-style i
 - **Code:** MIT © Pantheon Team (see [`LICENSE`](../LICENSE)).
 - **Flags:** [flag-icons](https://github.com/lipis/flag-icons), MIT.
 - **World map:** [@svg-maps/world](https://github.com/VictorCazanave/svg-maps), CC BY 4.0.
+- **Axis of Resistance flag** (`assets/img/axis-of-resistance.webp`): image published by [Workers World](https://www.workers.org/wp-content/uploads/axis-of-resistance072724.png); rights belong to their respective owners.
 - **PNG export:** [html2canvas](https://github.com/niklasvh/html2canvas), MIT.
 
 ---

@@ -1,0 +1,22 @@
+# Verifica o projeto a cada push e pull request (não publica nada).
+name: Verificar projeto
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Sintaxe dos scripts
+        run: |
+          node --check assets/js/i18n.js
+          node --check assets/js/presets.js
+          node --check assets/js/app.js
+      - name: Versões de idioma em dia
+        run: |
+          python3 tools/build-langs.py
+          git diff --exit-code -- en es fr ru || { echo "Rode 'python3 tools/build-langs.py' e faça commit das pastas de idioma."; exit 1; }

@@ -1,0 +1,52 @@
+# Publica o Wikibox Alliance Emulator no GitHub Pages a cada push na branch main.
+name: Deploy no GitHub Pages
+
+# Para publicar automaticamente a cada push, escolha "GitHub Actions" em Settings → Pages → Source
+# e acrescente abaixo:   push: { branches: [main] }
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Verificar arquivos essenciais
+        run: |
+          for f in index.html en/index.html es/index.html fr/index.html ru/index.html assets/js/i18n.js assets/js/app.js assets/js/presets.js vendor/world-map.js vendor/flag-list.js; do
+            test -f "$f" || { echo "Arquivo ausente: $f"; exit 1; }
+          done
+          node --check assets/js/app.js
+          node --check assets/js/presets.js
+          node --check assets/js/i18n.js
+
+      - name: Verificar versões de idioma (en/es/fr/ru)
+        run: |
+          python3 tools/build-langs.py
+          git diff --exit-code -- en es fr ru || { echo "Rode 'python3 tools/build-langs.py' e faça commit das pastas de idioma."; exit 1; }
+
+      - name: Configurar Pages
+        uses: actions/configure-pages@v5
+
+      - name: Enviar artefato
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+
+      - name: Publicar
+        id: deployment
+        uses: actions/deploy-pages@v4

@@ -27,9 +27,13 @@ Roda **100% dentro do GitHub**. É um site estático publicado pelo GitHub Pages
 | 📱 **Responsivo** | Funciona no celular, alternando entre editor e pré-visualização. |
 
 ### Modelos incluídos
-União Europeia · OTAN · Mercosul · BRICS · ASEAN · *Pacto Pantheon* (exemplo fictício) · Em branco
+União Europeia · OTAN · Mercosul · BRICS · ASEAN · Liga Árabe · Grupo de Visegrado · União Econômica Eurasiática
 
-Abra um modelo direto pela URL com `?preset=eu`, `?preset=nato`, `?preset=mercosul`, `?preset=brics`, `?preset=asean`, `?preset=pantheon` ou `?preset=blank`.
+Do mod *The Fire Rises*: Organização do Tratado de Defesa do Pacífico · Eixo da Resistência
+
+Outros: *Pacto Pantheon* (exemplo fictício) · Em branco
+
+Abra um modelo direto pela URL com `?preset=eu`, `?preset=nato`, `?preset=mercosul`, `?preset=brics`, `?preset=asean`, `?preset=arab`, `?preset=v4`, `?preset=eaeu`, `?preset=pdto`, `?preset=axis`, `?preset=pantheon` ou `?preset=blank`.
 
 > Os dados dos modelos são ilustrativos e podem ficar desatualizados. Confira as informações antes de publicar.
 
@@ -85,6 +89,7 @@ Todas as dependências estão **dentro do repositório**. Nada é carregado de C
 - Textos da interface: `assets/js/i18n.js` (chave em português → `[en, es, fr, ru]`).
 - Textos dos modelos: `assets/js/presets.js` (`P(pt, en, es, fr, ru)`).
 - Depois de alterar o `index.html` da raiz, rode `python3 tools/build-langs.py` para atualizar as pastas de idioma.
+- Ao publicar uma atualização, aumente o número `?v=` dos arquivos no `index.html` (ex.: `?v=2.0.0` → `?v=2.1.0`) para que os navegadores não usem versões antigas em cache.
 
 ---
 
@@ -107,6 +112,7 @@ Este é um projeto independente que **emula o layout** de caixas de informação
 - **Código:** MIT © Pantheon Team (veja [`LICENSE`](LICENSE)).
 - **Bandeiras:** [flag-icons](https://github.com/lipis/flag-icons), MIT (`flags/LICENSE-flag-icons.txt`).
 - **Mapa-múndi:** [@svg-maps/world](https://github.com/VictorCazanave/svg-maps), CC BY 4.0 (`vendor/LICENSE-svg-maps-world.md`).
+- **Bandeira do Eixo da Resistência** (`assets/img/axis-of-resistance.webp`): imagem publicada por [Workers World](https://www.workers.org/wp-content/uploads/axis-of-resistance072724.png); direitos de seus respectivos titulares.
 - **Exportação PNG:** [html2canvas](https://github.com/niklasvh/html2canvas), MIT (`vendor/LICENSE-html2canvas.txt`).
 
 ---

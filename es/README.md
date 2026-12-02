@@ -26,9 +26,13 @@ Funciona **100 % dentro de GitHub**. Es un sitio estático publicado con GitHub 
 | 📱 **Adaptable** | Funciona en el móvil, alternando entre editor y vista previa. |
 
 ### Plantillas incluidas
-Unión Europea · OTAN · Mercosur · BRICS · ASEAN · *Pacto Pantheon* (ejemplo ficticio) · En blanco
+Unión Europea · OTAN · Mercosur · BRICS · ASEAN · Liga Árabe · Grupo de Visegrado · Unión Económica Euroasiática
 
-Abre una plantilla directamente desde la URL con `?preset=eu`, `?preset=nato`, `?preset=mercosul`, `?preset=brics`, `?preset=asean`, `?preset=pantheon` o `?preset=blank`.
+Del mod *The Fire Rises*: Organización del Tratado de Defensa del Pacífico · Eje de la Resistencia
+
+Otros: *Pacto Pantheon* (ejemplo ficticio) · En blanco
+
+Abre una plantilla directamente desde la URL con `?preset=eu`, `?preset=nato`, `?preset=mercosul`, `?preset=brics`, `?preset=asean`, `?preset=arab`, `?preset=v4`, `?preset=eaeu`, `?preset=pdto`, `?preset=axis`, `?preset=pantheon` o `?preset=blank`.
 
 > Los datos de las plantillas son ilustrativos y pueden quedar desactualizados. Verifica la información antes de publicar.
 
@@ -106,6 +110,7 @@ Es un proyecto independiente que **emula el diseño** de las cajas de informaci�
 - **Código:** MIT © Pantheon Team (ver [`LICENSE`](../LICENSE)).
 - **Banderas:** [flag-icons](https://github.com/lipis/flag-icons), MIT.
 - **Mapamundi:** [@svg-maps/world](https://github.com/VictorCazanave/svg-maps), CC BY 4.0.
+- **Bandera del Eje de la Resistencia** (`assets/img/axis-of-resistance.webp`): imagen publicada por [Workers World](https://www.workers.org/wp-content/uploads/axis-of-resistance072724.png); derechos de sus respectivos titulares.
 - **Exportación PNG:** [html2canvas](https://github.com/niklasvh/html2canvas), MIT.
 
 ---

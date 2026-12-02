@@ -26,9 +26,13 @@ Il fonctionne **entièrement sur GitHub**. C'est un site statique publié avec G
 | 📱 **Adaptatif** | Fonctionne sur mobile, en alternant entre éditeur et aperçu. |
 
 ### Modèles inclus
-Union européenne · OTAN · Mercosur · BRICS · ASEAN · *Pacte Pantheon* (exemple fictif) · Vierge
+Union européenne · OTAN · Mercosur · BRICS · ASEAN · Ligue arabe · Groupe de Visegrád · Union économique eurasiatique
 
-Ouvrez un modèle directement depuis l'URL avec `?preset=eu`, `?preset=nato`, `?preset=mercosul`, `?preset=brics`, `?preset=asean`, `?preset=pantheon` ou `?preset=blank`.
+Du mod *The Fire Rises* : Organisation du traité de défense du Pacifique · Axe de la résistance
+
+Autres : *Pacte Pantheon* (exemple fictif) · Vierge
+
+Ouvrez un modèle directement depuis l'URL avec `?preset=eu`, `?preset=nato`, `?preset=mercosul`, `?preset=brics`, `?preset=asean`, `?preset=arab`, `?preset=v4`, `?preset=eaeu`, `?preset=pdto`, `?preset=axis`, `?preset=pantheon` ou `?preset=blank`.
 
 > Les données des modèles sont illustratives et peuvent devenir obsolètes. Vérifiez-les avant de publier.
 
@@ -106,6 +110,7 @@ Ce projet indépendant **émule la mise en page** des boîtes d'information de s
 - **Code :** MIT © Pantheon Team (voir [`LICENSE`](../LICENSE)).
 - **Drapeaux :** [flag-icons](https://github.com/lipis/flag-icons), MIT.
 - **Carte du monde :** [@svg-maps/world](https://github.com/VictorCazanave/svg-maps), CC BY 4.0.
+- **Drapeau de l'Axe de la résistance** (`assets/img/axis-of-resistance.webp`) : image publiée par [Workers World](https://www.workers.org/wp-content/uploads/axis-of-resistance072724.png) ; droits réservés à leurs titulaires.
 - **Export PNG :** [html2canvas](https://github.com/niklasvh/html2canvas), MIT.
 
 ---

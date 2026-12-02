@@ -1,0 +1,8 @@
+{
+  "name": "Wikibox Alliance Emulator",
+  "image": "mcr.microsoft.com/devcontainers/python:3",
+  "forwardPorts": [8000],
+  "portsAttributes": { "8000": { "label": "Wikibox Alliance Emulator", "onAutoForward": "openPreview" } },
+  "postAttachCommand": "python3 -m http.server 8000",
+  "customizations": { "vscode": { "extensions": ["esbenp.prettier-vscode"] } }
+}

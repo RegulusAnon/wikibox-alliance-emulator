@@ -26,9 +26,13 @@
 | 📱 **Адаптивность** | Работает на телефоне: редактор и просмотр переключаются вкладками. |
 
 ### Встроенные шаблоны
-Европейский союз · НАТО · Меркосур · БРИКС · АСЕАН · *Пакт Пантеон* (вымышленный пример) · Пустой
+Европейский союз · НАТО · Меркосур · БРИКС · АСЕАН · Лига арабских государств · Вишеградская группа · Евразийский экономический союз
 
-Шаблон можно открыть прямо по ссылке: `?preset=eu`, `?preset=nato`, `?preset=mercosul`, `?preset=brics`, `?preset=asean`, `?preset=pantheon` или `?preset=blank`.
+Из мода *The Fire Rises*: Организация Тихоокеанского оборонительного договора · Ось сопротивления
+
+Другие: *Пакт Пантеон* (вымышленный пример) · Пустой
+
+Шаблон можно открыть прямо по ссылке: `?preset=eu`, `?preset=nato`, `?preset=mercosul`, `?preset=brics`, `?preset=asean`, `?preset=arab`, `?preset=v4`, `?preset=eaeu`, `?preset=pdto`, `?preset=axis`, `?preset=pantheon` или `?preset=blank`.
 
 > Данные в шаблонах носят иллюстративный характер и могут устареть. Проверяйте их перед публикацией.
 
@@ -106,6 +110,7 @@ wikibox-alliance-emulator/
 - **Код:** MIT © Pantheon Team (см. [`LICENSE`](../LICENSE)).
 - **Флаги:** [flag-icons](https://github.com/lipis/flag-icons), MIT.
 - **Карта мира:** [@svg-maps/world](https://github.com/VictorCazanave/svg-maps), CC BY 4.0.
+- **Флаг «Оси сопротивления»** (`assets/img/axis-of-resistance.webp`): изображение опубликовано [Workers World](https://www.workers.org/wp-content/uploads/axis-of-resistance072724.png); права принадлежат их владельцам.
 - **Экспорт PNG:** [html2canvas](https://github.com/niklasvh/html2canvas), MIT.
 
 ---
