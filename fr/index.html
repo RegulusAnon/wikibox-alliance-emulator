@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<!-- Arquivo gerado por tools/build-langs.py — edite o index.html da raiz. -->
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wikibox Alliance Emulator</title>
+  <meta name="description" content="Émulateur d'infobox d'alliances et d'organisations supranationales, avec éditeur visuel complet. Powered by Pantheon Team.">
+  <meta property="og:title" content="Wikibox Alliance Emulator">
+  <meta property="og:description" content="Émulateur d'infobox d'alliances et d'organisations supranationales, avec éditeur visuel complet. Powered by Pantheon Team.">
+  <link rel="icon" href="../assets/img/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/css/infobox.css">
+  <link rel="stylesheet" href="../assets/css/editor.css">
+</head>
+<body data-view="editor">
+  <header class="topbar">
+    <div class="brand">
+      <img src="../assets/img/icon.svg" alt="">
+      <span>Wikibox Alliance Emulator <small>· Pantheon Team</small></span>
+    </div>
+    <select id="lang" class="btn" data-i18n-title="Idioma" title="Idioma" aria-label="Idioma"></select>
+    <select id="preset" class="btn" data-i18n-title="Carregar um modelo pronto" title="Carregar um modelo pronto">
+      <option value="" data-i18n>Modelos…</option>
+    </select>
+    <button id="btn-undo" class="btn" data-i18n-title="Desfazer (Ctrl+Z)" title="Desfazer (Ctrl+Z)" disabled>↶</button>
+    <button id="btn-redo" class="btn" data-i18n-title="Refazer (Ctrl+Y)" title="Refazer (Ctrl+Y)" disabled>↷</button>
+    <button id="btn-open" class="btn" data-i18n-title="Abrir um projeto .json" title="Abrir um projeto .json" data-i18n>Abrir</button>
+    <button id="btn-export" class="btn" data-i18n-title="PNG, SVG do mapa, JSON e wikitexto" title="PNG, SVG do mapa, JSON e wikitexto" data-i18n>Exportar</button>
+    <button id="btn-share" class="btn" data-i18n-title="Gerar link com o projeto embutido" title="Gerar link com o projeto embutido" data-i18n>Compartilhar</button>
+  </header>
+
+  <nav class="mobile-switch">
+    <button data-view="editor" class="active" data-i18n>Editor</button>
+    <button data-view="preview" data-i18n>Pré-visualização</button>
+  </nav>
+
+  <main class="layout">
+    <section class="panel" aria-label="Editor">
+      <nav class="tabs">
+        <button data-tab="geral" data-i18n>Geral</button>
+        <button data-tab="blocos" class="active" data-i18n>Blocos</button>
+        <button data-tab="aparencia" data-i18n>Aparência</button>
+        <button data-tab="ajuda" data-i18n>Ajuda</button>
+      </nav>
+      <div id="tab-content"></div>
+    </section>
+
+    <section class="preview-pane" aria-label="Pré-visualização">
+      <div class="preview-toolbar">
+        <label><input type="checkbox" id="pv-context"> <span data-i18n>Contexto de artigo</span></label>
+        <label><span data-i18n>Zoom</span>
+          <select id="pv-zoom">
+            <option value="0.75">75%</option>
+            <option value="1" selected>100%</option>
+            <option value="1.25">125%</option>
+            <option value="1.5">150%</option>
+            <option value="2">200%</option>
+          </select>
+        </label>
+        <label><input type="checkbox" id="pv-ph" checked> <span data-i18n>Marcadores de imagem vazia</span></label>
+        <button id="btn-png" class="btn sm primary" style="margin-left:auto" data-i18n>Baixar PNG</button>
+      </div>
+      <div id="stage-wrap"><div id="stage" class="wbx-page"></div></div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    Powered by <strong>Pantheon Team</strong> · Wikibox Alliance Emulator · <span data-i18n>projeto independente, sem vínculo com a Wikimedia Foundation</span>
+    <a id="repo-link" href="#" target="_blank" rel="noopener" hidden data-i18n>· Código no GitHub</a>
+  </footer>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script>window.WBX_LANG = 'fr'; window.WBX_BASE = '../';</script>
+  <script src="../assets/js/i18n.js"></script>
+  <script src="../vendor/html2canvas.min.js"></script>
+  <script src="../vendor/flag-list.js"></script>
+  <script src="../vendor/world-map.js"></script>
+  <script src="../assets/js/presets.js"></script>
+  <script src="../assets/js/app.js"></script>
+</body>
+</html>
