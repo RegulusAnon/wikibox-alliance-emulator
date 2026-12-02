@@ -1,0 +1,128 @@
+/* ==========================================================================
+   Wikibox Alliance Emulator — estilo do infobox
+   Reproduz visualmente o infobox padrão de enciclopédias MediaWiki (skin Vector).
+   ========================================================================== */
+
+.wbx-page {
+  --wbx-link: #3366cc;
+  --wbx-text: #202122;
+  --wbx-border: #a2a9b1;
+  --wbx-bg: #f8f9fa;
+  background: #ffffff;
+  color: var(--wbx-text);
+  font-family: sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* ---------- Contexto de artigo (opcional) ---------- */
+.wbx-article { max-width: 960px; margin: 0 auto; padding: 16px 24px 32px; }
+.wbx-article h1 {
+  font-family: 'Linux Libertine', 'Georgia', 'Times', 'Source Serif Pro', serif;
+  font-size: 1.8em; font-weight: normal; line-height: 1.375;
+  margin: 0 0 .25em; padding: 0; border-bottom: 1px solid var(--wbx-border);
+}
+.wbx-article .wbx-tagline { font-size: 12.7px; color: #54595d; margin: 0 0 1em; }
+.wbx-article a { color: var(--wbx-link); text-decoration: none; }
+.wbx-article a:hover { text-decoration: underline; }
+.wbx-article .wbx-body p { margin: .5em 0 1em; }
+.wbx-article::after { content: ""; display: block; clear: both; }
+
+/* ---------- Infobox ---------- */
+.infobox {
+  border: 1px solid var(--wbx-border);
+  border-spacing: 3px;
+  background-color: var(--wbx-bg);
+  color: #000;
+  margin: .5em 0 .5em 1em;
+  padding: .2em;
+  float: right;
+  clear: right;
+  font-size: 88%;
+  line-height: 1.5em;
+  width: 22em;
+  font-family: sans-serif;
+  border-collapse: separate;
+}
+.wbx-solo .infobox { float: none; margin: 0 auto; }
+
+.infobox th, .infobox td { vertical-align: top; text-align: left; }
+.infobox a { color: var(--wbx-link); text-decoration: none; }
+.infobox a:hover { text-decoration: underline; }
+.infobox a.new { color: #d73333; }
+
+.infobox-above {
+  font-size: 125%; font-weight: bold; text-align: center !important;
+  padding: .2em; line-height: 1.3em;
+}
+.infobox-subheader { text-align: center !important; font-weight: normal; padding: 0 .2em .2em; }
+.infobox-subheader .wbx-native { font-style: italic; display: block; }
+
+.infobox-header {
+  text-align: center !important; font-weight: bold; padding: .1em .3em;
+  background-color: #eaecf0;
+}
+.infobox-label { font-weight: bold; padding: .1em .65em .1em .3em; width: 40%; }
+.infobox-label.wbx-indent { font-weight: normal; padding-left: .6em; }
+.infobox-label.wbx-indent::before { content: "•\00a0"; font-weight: bold; }
+.infobox-data { padding: .1em .3em; }
+.infobox-full-data { text-align: center !important; padding: .1em .3em; }
+.infobox-image { text-align: center !important; padding: .4em .3em .2em; }
+.infobox-caption { font-size: 95%; line-height: 1.4em; text-align: center; padding-top: .2em; }
+.infobox-below { text-align: center !important; padding: .2em; font-size: 95%; }
+
+/* Bandeira + emblema lado a lado */
+.wbx-imgrow { display: flex; justify-content: space-around; align-items: flex-end; gap: .5em; }
+.wbx-imgrow figure { margin: 0; flex: 1 1 0; display: flex; flex-direction: column; align-items: center; }
+.wbx-imgrow img { max-width: 100%; height: auto; display: block; }
+.wbx-imgrow img.wbx-bordered { border: 1px solid #c8ccd1; }
+.wbx-imgrow figcaption { font-size: 95%; line-height: 1.3em; margin-top: .25em; }
+
+/* Lema / hino */
+.wbx-motto { padding: .2em .3em; text-align: center !important; }
+
+/* Ícones de bandeira inline (estilo flagicon) */
+.wbx-flag {
+  display: inline-block; height: 15px; width: auto; min-width: 15px; max-width: 30px;
+  border: 1px solid #c8ccd1; vertical-align: -2px; margin-right: .35em;
+  box-sizing: content-box; background: #fff;
+}
+.wbx-flag.wbx-blank { border-style: dashed; }
+
+/* Listas de membros */
+.wbx-members { list-style: none; margin: 0; padding: 0; text-align: left; }
+.wbx-members li { margin: 0; padding: 0; line-height: 1.6em; break-inside: avoid; }
+.wbx-members.wbx-cols-2 { columns: 2; column-gap: .8em; }
+.wbx-members.wbx-cols-3 { columns: 3; column-gap: .6em; }
+.wbx-members .wbx-note { color: #54595d; font-size: 90%; }
+.wbx-collapse-head {
+  text-align: center !important; font-weight: bold; padding: .1em .3em;
+  position: relative;
+}
+.wbx-toggle {
+  float: right; font-weight: normal; font-size: 90%; color: var(--wbx-link);
+  cursor: pointer; user-select: none; margin-left: .5em;
+}
+.wbx-collapsed .wbx-collapse-body { display: none; }
+
+/* Listas com marcadores no valor */
+.infobox ul.wbx-ul { margin: 0 0 0 1.2em; padding: 0; list-style: disc; }
+.infobox ul.wbx-plain { margin: 0; padding: 0; list-style: none; }
+
+.infobox sup.reference { font-size: 75%; line-height: 1; vertical-align: super; }
+.infobox small, .infobox .wbx-small { font-size: 85%; }
+
+/* Mapa */
+.wbx-map svg { width: 100%; height: auto; display: block; }
+.wbx-map-frame { border: 1px solid #c8ccd1; background: #fff; line-height: 0; }
+.wbx-legend { text-align: left; font-size: 95%; line-height: 1.4em; margin: .3em .2em 0; }
+.wbx-legend span.wbx-swatch {
+  display: inline-block; width: 1em; height: 1em; border: 1px solid #72777d;
+  vertical-align: -2px; margin-right: .35em;
+}
+
+/* Telas estreitas: a caixa ocupa a largura (como na versão móvel das enciclopédias) */
+@media (max-width: 640px) {
+  .wbx-article { padding: 12px; }
+  .wbx-article .infobox { float: none; margin: 0 auto 1em; max-width: 100%; }
+}

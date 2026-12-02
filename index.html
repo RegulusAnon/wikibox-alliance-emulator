@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wikibox Alliance Emulator</title>
+  <meta name="description" content="Emulador de infoboxes de alianças e organizações supranacionais, com editor visual completo. Powered by Pantheon Team.">
+  <meta property="og:title" content="Wikibox Alliance Emulator">
+  <meta property="og:description" content="Crie infoboxes de alianças e organizações supranacionais com estética enciclopédica.">
+  <link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/infobox.css">
+  <link rel="stylesheet" href="assets/css/editor.css">
+</head>
+<body data-view="editor">
+  <header class="topbar">
+    <div class="brand">
+      <img src="assets/img/icon.svg" alt="">
+      <span>Wikibox Alliance Emulator <small>· Pantheon Team</small></span>
+    </div>
+    <select id="preset" class="btn" title="Carregar um modelo pronto">
+      <option value="">Modelos…</option>
+    </select>
+    <button id="btn-undo" class="btn" title="Desfazer (Ctrl+Z)" disabled>↶</button>
+    <button id="btn-redo" class="btn" title="Refazer (Ctrl+Y)" disabled>↷</button>
+    <button id="btn-open" class="btn" title="Abrir um projeto .json">Abrir</button>
+    <button id="btn-export" class="btn" title="PNG, SVG do mapa, JSON e wikitexto">Exportar</button>
+    <button id="btn-share" class="btn" title="Gerar link com o projeto embutido">Compartilhar</button>
+  </header>
+
+  <nav class="mobile-switch">
+    <button data-view="editor" class="active">Editor</button>
+    <button data-view="preview">Pré-visualização</button>
+  </nav>
+
+  <main class="layout">
+    <section class="panel" aria-label="Editor">
+      <nav class="tabs">
+        <button data-tab="geral">Geral</button>
+        <button data-tab="blocos" class="active">Blocos</button>
+        <button data-tab="aparencia">Aparência</button>
+        <button data-tab="ajuda">Ajuda</button>
+      </nav>
+      <div id="tab-content"></div>
+    </section>
+
+    <section class="preview-pane" aria-label="Pré-visualização">
+      <div class="preview-toolbar">
+        <label><input type="checkbox" id="pv-context"> Contexto de artigo</label>
+        <label>Zoom
+          <select id="pv-zoom">
+            <option value="0.75">75%</option>
+            <option value="1" selected>100%</option>
+            <option value="1.25">125%</option>
+            <option value="1.5">150%</option>
+            <option value="2">200%</option>
+          </select>
+        </label>
+        <label><input type="checkbox" id="pv-ph" checked> Marcadores de imagem vazia</label>
+        <button id="btn-png" class="btn sm primary" style="margin-left:auto">Baixar PNG</button>
+      </div>
+      <div id="stage-wrap"><div id="stage" class="wbx-page"></div></div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    Powered by <strong>Pantheon Team</strong> · Wikibox Alliance Emulator · projeto independente, sem vínculo com a Wikimedia Foundation
+    <a id="repo-link" href="#" target="_blank" rel="noopener" hidden>· Código no GitHub</a>
+  </footer>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script src="vendor/html2canvas.min.js"></script>
+  <script src="vendor/flag-list.js"></script>
+  <script src="vendor/world-map.js"></script>
+  <script src="assets/js/presets.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
