@@ -4,7 +4,7 @@
 
 Roda **100% dentro do GitHub**. É um site estático publicado pelo GitHub Pages, sem servidor, sem banco de dados e sem etapa de build. Também dá para usar no GitHub Codespaces ou simplesmente abrindo o `index.html` no navegador.
 
-> 🌐 **Demo:** `https://RegulusAnon.github.io/wikibox-alliance-emulator/`
+📝 Funcional em: https://RegulusAnon.github.io/wikibox-alliance-emulator/
 
 ---
 
