@@ -4,7 +4,7 @@
 
 Roda **100% dentro do GitHub**. É um site estático publicado pelo GitHub Pages, sem servidor, sem banco de dados e sem etapa de build. Também dá para usar no GitHub Codespaces ou simplesmente abrindo o `index.html` no navegador.
 
-> 🌐 **Demo:** `https://<seu-usuario>.github.io/wikibox-alliance-emulator/`
+> 🌐 **Demo:** `https://RegulusAnon.github.io/wikibox-alliance-emulator/`
 
 ---
 
@@ -31,14 +31,6 @@ Abra um modelo direto pela URL com `?preset=eu`, `?preset=nato`, `?preset=mercos
 > Os dados dos modelos são ilustrativos e podem ficar desatualizados. Confira as informações antes de publicar.
 
 ---
-
-## 🚀 Publicar no GitHub Pages (3 passos)
-
-1. **Crie o repositório.** Envie esta pasta para um repositório novo chamado `wikibox-alliance-emulator` (ou faça um *fork*).
-2. **Ative o Pages.** Em **Settings → Pages → Build and deployment → Source**, escolha **GitHub Actions**.
-3. **Faça um push na `main`.** O workflow `.github/workflows/pages.yml` valida os arquivos e publica o site. O endereço aparece na aba **Actions** e em **Settings → Pages**.
-
-> Alternativa sem Actions: em **Source**, escolha *Deploy from a branch* → `main` / `(root)`. O arquivo `.nojekyll` já está incluído.
 
 ### Usar no GitHub Codespaces
 Clique em **Code → Codespaces → Create codespace on main**. O servidor local sobe sozinho na porta 8000 e a pré-visualização abre automaticamente (configuração em `.devcontainer/`).
